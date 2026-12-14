@@ -1,0 +1,19 @@
+[package]
+name = "rein-account"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+publish = false
+
+[lib]
+crate-type = ["lib", "cdylib"]
+doctest = false
+
+[dependencies]
+soroban-sdk = { workspace = true }
+
+[dev-dependencies]
+soroban-sdk = { workspace = true, features = ["testutils"] }
+guard-policy = { path = "../guard-policy" }
+ed25519-dalek = { version = "2", features = ["rand_core"] }
+rand = "0.8"

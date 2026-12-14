@@ -1,0 +1,30 @@
+{
+  "name": "rein",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Agent spending accounts on Stellar: on-chain caps, merchant allowlists, one-click revoke, auditable receipts.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build:contracts": "stellar contract build",
+    "test:contracts": "cargo test --workspace",
+    "test": "npm run test:contracts && npm run test:cli",
+    "test:cli": "node --test packages/rein-cli/test/*.test.mjs",
+    "keys": "node packages/rein-cli/src/keys.mjs",
+    "deploy": "bash scripts/deploy.sh",
+    "setup": "node packages/rein-cli/src/setup.mjs",
+    "rein": "node packages/rein-cli/src/cli.mjs",
+    "demo": "node packages/rein-cli/src/demo.mjs",
+    "worker:dev": "wrangler dev --config packages/rein-web/wrangler.toml",
+    "worker:deploy": "wrangler deploy --config packages/rein-web/wrangler.toml"
+  },
+  "dependencies": {
+    "@stellar/stellar-sdk": "^17.5.0"
+  }
+}

@@ -1,0 +1,19 @@
+# Secrets and local state — never commit
+.env
+.env.*
+!.env.example
+*.pem
+.git-credentials
+
+# Rust
+target/
+test_snapshots/
+
+# Node
+node_modules/
+npm-debug.log*
+.wrangler/
+dist/
+
+# OS
+.DS_Store

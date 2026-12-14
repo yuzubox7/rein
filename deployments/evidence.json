@@ -1,0 +1,64 @@
+{
+  "generatedAt": "2026-12-14T16:46:38.006Z",
+  "network": "testnet",
+  "contracts": {
+    "rpcUrl": "https://soroban-testnet.stellar.org",
+    "networkPassphrase": "Test SDF Network ; September 2015",
+    "guardId": "CCEFZFCGCDATG7CE6OFDMIVHLVLERJUR2VYBLR6TMX5P22YD2WT33FBQ",
+    "accountId": "CB5LIIQ762YSGRSTD2MKRHSJSEYHXZLFNEPH6MCLZHS5G4M5F2QYJ52P",
+    "tokenId": "CB66E5MAKW6QHU4TJ7JL62BUXKDNNIFTAU7TZAWSHZW243HRV5TE5ICL"
+  },
+  "payment_allowed": {
+    "tx": "7ce3981d392f229292f93974df274857b764957a4578d73164bf9b016ba09e4b",
+    "amount": "1.00",
+    "to": "GBJQ25ICA5E2XE5FNQJLH3TAYSJSFSSH53EJJOSOUXBH5UIYPZJXWMIL",
+    "spent_in_window": "10000000",
+    "period_max": "500000000"
+  },
+  "payment_over_cap": {
+    "reason": "GuardPolicy refused the payment: TxCapExceeded",
+    "tx": "d2d9e4ce7c11ba3b989b85426c93201318752c070f62ed54e2e1777d57f811d5",
+    "status": "FAILED"
+  },
+  "payment_wrong_recipient": {
+    "reason": "GuardPolicy refused the payment: RecipientNotAllowed",
+    "tx": "9cda7a8dcfdb1adb6001e03b023a331aad63fb298f9ea9f405e11c221459ed3e",
+    "status": "FAILED"
+  },
+  "pause": {
+    "tx": "7f3f273d686a3a1f0f1a1e39e512b4dedb6221993062d1b2f16e4b021f3926e1"
+  },
+  "payment_after_pause": {
+    "reason": "GuardPolicy refused the payment: Paused",
+    "tx": "75bb62cac063f3fb1eb2ac5de90298b5a0fa998967c0685be56b1c4928249496",
+    "status": "FAILED"
+  },
+  "unpause": {
+    "tx": "da3683d435e70ede63a494c7125b8bb6e6ab0a6d8e919ce84bc28f978853c6fc"
+  },
+  "receipts": [
+    {
+      "tx": "7ce3981d392f229292f93974df274857b764957a4578d73164bf9b016ba09e4b",
+      "ledger": 6248630,
+      "agent": "GCURRQG4OVAVPXATYP4BIZYJWDKZ53SSZZGUJWX23CKDEFRIJJN4BJDB",
+      "to": "GBJQ25ICA5E2XE5FNQJLH3TAYSJSFSSH53EJJOSOUXBH5UIYPZJXWMIL",
+      "amount": "10000000",
+      "spent_in_window": "10000000",
+      "period_max": "500000000"
+    }
+  ],
+  "agents": [
+    {
+      "address": "GCURRQG4OVAVPXATYP4BIZYJWDKZ53SSZZGUJWX23CKDEFRIJJN4BJDB",
+      "per_tx_max": "2.00",
+      "period_max": "10.00"
+    },
+    {
+      "address": "GDVJ34YUPDDQRFSH56RSQR2LKZDBFLZN3UTBCHLDIWEYOS3C5ECDA2MI",
+      "per_tx_max": "1.00",
+      "period_max": "25.00"
+    }
+  ],
+  "balance_before": "6000000000",
+  "balance_after": "5990000000"
+}
