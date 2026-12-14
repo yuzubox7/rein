@@ -16,6 +16,7 @@ agent (Ed25519) ──restricted signer──┘            └── PaymentGua
 ```
 
 - **Live console:** <https://rein.yuzubox.workers.dev>
+- **Demo video (2 min, English narration, captions):** <https://yuzubox7.github.io/rein-demo/>
 - **Network:** Stellar testnet (Protocol 30). No real money anywhere in this repository.
 - **Contracts:** `ReinAccount` `CB5LIIQ762YSGRSTD2MKRHSJSEYHXZLFNEPH6MCLZHS5G4M5F2QYJ52P` ·
   `GuardPolicy` `CCEFZFCGCDATG7CE6OFDMIVHLVLERJUR2VYBLR6TMX5P22YD2WT33FBQ` ·
